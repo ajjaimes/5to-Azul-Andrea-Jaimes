@@ -11,3 +11,8 @@ actividad 8 octubre: https://www.tinkercad.com/things/jkFUe1pLtWH-fantabulous-go
 https://www.tinkercad.com/things/5DVRIUUoemD/editel?returnTo=%2Fdashboard&sharecode=WX5oBfho9dAVFPfwgKF-kWpncJ87xeedubs7JCJ6FMg
 
 <img width="1194" height="834" alt="image" src="https://github.com/user-attachments/assets/9916cba6-f50d-4916-9bf1-c49ba539ef47" />
+<img width="1440" height="900" alt="Screenshot 2026-11-13 at 12 14 44 PM" src="https://github.com/user-attachments/assets/0c6aa650-271a-456a-bab9-47596a0d5193" />
+
+
+https://github.com/user-attachments/assets/26cfd777-c982-4314-872e-ba987faa7293
+
