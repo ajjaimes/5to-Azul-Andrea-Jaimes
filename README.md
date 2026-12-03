@@ -15,4 +15,6 @@ https://www.tinkercad.com/things/5DVRIUUoemD/editel?returnTo=%2Fdashboard&sharec
 
 
 https://github.com/user-attachments/assets/26cfd777-c982-4314-872e-ba987faa7293
-
+metas segundo lapso:
+1.- dejar de ser tan floja y hacer las actividades en clase
+2.- organizar mejor el GitHub
